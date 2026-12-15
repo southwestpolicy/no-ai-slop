@@ -1,0 +1,19 @@
+{
+  "name": "no-ai-slop",
+  "owner": {
+    "name": "Southwest Public Policy Institute",
+    "url": "https://southwestpolicy.com"
+  },
+  "metadata": {
+    "description": "SPPI's edition of No AI Slop, based on Peter Yang's original (MIT)."
+  },
+  "plugins": [
+    {
+      "name": "no-ai-slop",
+      "source": "./",
+      "description": "Removes AI slop patterns from writing and applies SPPI house style to SPPI work.",
+      "version": "1.1.0",
+      "category": "productivity"
+    }
+  ]
+}
