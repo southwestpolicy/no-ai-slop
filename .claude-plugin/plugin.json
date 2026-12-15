@@ -1,0 +1,21 @@
+{
+  "name": "no-ai-slop",
+  "version": "1.1.0",
+  "description": "Removes 20+ patterns of AI slop from any piece of writing without flattening the writer's voice, and applies Southwest Public Policy Institute (SPPI) house style to SPPI op-eds, papers, briefs, releases, letters and posts.",
+  "author": {
+    "name": "Southwest Public Policy Institute",
+    "url": "https://southwestpolicy.com"
+  },
+  "homepage": "https://github.com/southwestpolicy/no-ai-slop",
+  "repository": "https://github.com/southwestpolicy/no-ai-slop",
+  "license": "MIT",
+  "keywords": [
+    "writing",
+    "editing",
+    "voice",
+    "AI slop",
+    "SPPI",
+    "house style"
+  ],
+  "icon": "./assets/no-ai-slop.png"
+}

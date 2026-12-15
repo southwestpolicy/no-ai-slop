@@ -34,6 +34,15 @@ For detect requests, make sure the response names each pattern found with a quot
 8. Are colons sentence case unless grammar, a proper noun, a title, or code requires otherwise?
 9. Are em dashes used sparingly: Usually none in short copy, and only 1-2 in longer drafts when they clearly help?
 
+## SPPI work
+
+Skip these checks when the draft is not SPPI work.
+
+1. Does the edit fit the format (op-ed, white paper, policy brief, press release, letter, social post) and leave boilerplate, docket numbers, signers, and signature blocks untouched?
+2. Are the house-voice moves kept: one governing analogy, real concession-then-rescue, short declarative paragraphs, direct claims, and every documented figure, date, case, and quote?
+3. Are stock advocacy phrases, unnamed consequences, unsourced research, vague actors, self-congratulation, and call-to-action kickers cut or made specific, with no invented sources?
+4. Is house style applied: APR without "the," exact figures with $ and commas, curly quotes, spaced em dashes in reports, no emoji or exclamation marks, states spelled out in text, southwestpolicy.com without www, and staff names as SPPI prints them?
+
 ## Final read
 
 1. Does the draft avoid robotic symmetry, repeated sentence shapes, and stacked punchy fragments?

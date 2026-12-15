@@ -1,6 +1,6 @@
 ---
 name: no-ai-slop
-description: Edit drafts into sharper, more human writing while preserving the writer's personal voice, or detect AI-slop patterns without rewriting. Use when the user wants a draft clearer, more direct, more opinionated, or less AI-sounding, or asks whether writing reads as AI.
+description: Edit drafts into sharper, more human writing while preserving the writer's personal voice, or detect AI-slop patterns without rewriting. Use when the user wants a draft clearer, more direct, more opinionated, or less AI-sounding, or asks whether writing reads as AI, including Southwest Public Policy Institute (SPPI) op-eds, white papers, policy briefs, press releases, comment letters and social posts, which also get SPPI house style.
 ---
 
 # No AI slop
@@ -87,10 +87,52 @@ Often-empty phrases: it's worth noting, it's important to note, at the end of th
 
 **Em dashes.** Do not use them as a default rhythm crutch. In short copy, use none. In longer drafts, 1-2 are fine if they clearly beat commas, periods, or parentheses. Remove clusters and decorative dashes.
 
+## SPPI work
+
+Apply this section when the draft is work for the Southwest Public Policy Institute (SPPI): a white paper, policy brief, press release, comment or coalition letter, testimony, social post, donor copy, or an op-ed by SPPI staff. It adds to the rules above. Where the two conflict, this section wins.
+
+**Know the format.**
+
+- **Op-eds** carry the author's first-person voice and argument. Top-tier outlets (The Wall Street Journal, The Washington Post) reward a contrarian or original structure. Don't sand it into a standard advocacy piece.
+- **White papers and policy briefs** use the institutional "we" and stay forensic and dry. Every number and claim should trace to a note: Chicago-style endnotes in white papers, a numbered Sources list in briefs.
+- **Press releases** follow AP style, open with the AP dateline, keep quotes in the text attributed to a named person, and end with ###. Leave the boilerplate alone.
+- **Comment and coalition letters** are formal and addressed to the agency, with the docket or project number intact. Never touch signer names, titles, organizations, or the signature block.
+- **Social posts** are plain and specific.
+
+**Keep the house voice.** Some SPPI habits look like slop patterns but are not. Keep them:
+
+- **One governing analogy** carried through the piece. Keep it and its callbacks. Cut any second or third metaphor that competes with it, and any closing line that only restates it more cutely.
+- **Concession, then rescue.** "Critics are right that X. But Y." Keep it when X is a point opponents actually make and Y answers it with a fact. Treat it as a binary contrast only when X is a strawman nobody holds.
+- **Short declarative paragraphs.** These are not dramatic fragmentation when each sentence is complete and carries a fact or a step in the argument.
+- **Direct, aggressive claims.** Don't hedge them into "may" or "could potentially" unless the evidence is genuinely uncertain.
+- **Documented facts over assertion.** Never cut a specific figure, date, case name, docket number, or quote to make a sentence smoother.
+
+**Policy-writing slop.** Cut these or make them specific:
+
+- **Stock advocacy phrases:** commonsense reform, hardworking families, everyday Americans, now more than ever, at a time when, it's time for lawmakers to act, a bold step, a comprehensive approach, stakeholders, a seat at the table, the data is clear, make no mistake.
+- **Unnamed consequences.** "Rate caps have unintended consequences" should name who loses access to which product, with the source. If the draft has no source, flag it.
+- **Unsourced research.** "Studies show," "research suggests," "economists agree." Cite the study in a note or cut the claim. Never supply a citation, figure, or quote that isn't in the draft or the user's sources. Ask instead.
+- **Vague actors.** "Washington," "regulators," or "the industry" when the draft means a specific agency, rule, bill, court, or company. Name it when the draft already identifies it.
+- **Self-congratulation.** "SPPI is proud to," "a leading voice," "a groundbreaking report." Say what the report found.
+- **Call-to-action kickers.** "The choice is clear," "Congress must act now." End on the specific recommendation.
+
+**House style.** Fix these and list them in What changed:
+
+- Write APR, never "the APR." Spell out "the annual percentage rate" only where the term needs defining.
+- Give exact figures with $ and commas ($2,500, not $2.5K). Never round or change a figure.
+- Use curly quotes and apostrophes.
+- In SPPI reports, em dashes are spaced ( — ). The em dash limits above still apply. This rule only sets their form.
+- No emoji. No exclamation marks.
+- Spell out states in running text (New Mexico). Use postal codes only in addresses.
+- Write southwestpolicy.com without www.
+- Use staff names as SPPI prints them: Patrick M. Brenner, President and CEO; Gregory A. Schroeder, Executive Vice President; Zachary S. Fort, Senior Vice President. Never shorten them to first names or nicknames in copy.
+
+In a detect request, report SPPI house-style and policy-slop findings the same way as other patterns.
+
 ## Workflow
 
 1. Read the full draft before editing.
-2. Identify the core point and the voice traits to preserve: vocabulary, cadence, bluntness, humor, uncertainty, digressions. If you cannot identify the core point, ask the user.
+2. Identify the core point and the voice traits to preserve: vocabulary, cadence, bluntness, humor, uncertainty, digressions. If you cannot identify the core point, ask the user. If the draft is SPPI work, identify its format and apply the SPPI work section.
 3. For a detect request, return the findings report described in Two jobs and stop.
 4. For an edit, make the minimum effective changes, then check the edited draft against `eval.md` yourself.
 5. If any check fails, fix the draft and run the checks again.
