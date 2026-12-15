@@ -1,0 +1,17 @@
+{
+  "name": "no-ai-slop",
+  "owner": {
+    "name": "Southwest Public Policy Institute",
+    "url": "https://southwestpolicy.com"
+  },
+  "description": "No AI Slop, adapted by the Southwest Public Policy Institute for policy, legal and research writing.",
+  "plugins": [
+    {
+      "name": "no-ai-slop",
+      "source": "./",
+      "description": "Edits drafts to remove 20+ AI-slop patterns without flattening the writer's voice, or flags those patterns without rewriting. Policy-aware: leaves quotations, terms of art, citations and numbers alone.",
+      "category": "productivity",
+      "tags": ["writing", "editing", "voice", "AI slop", "policy writing"]
+    }
+  ]
+}

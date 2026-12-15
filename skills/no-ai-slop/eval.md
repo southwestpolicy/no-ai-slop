@@ -14,13 +14,20 @@ For detect requests, make sure the response names each pattern found with a quot
 6. Are points front-loaded where that improves clarity without forcing every unit into the same structure?
 7. Do sentences earn their place, with concrete facts, protected details, and direct verbs where the draft supports them?
 8. Does every generic sentence pass the portability test, or was it cut or made specific to this subject?
-9. Does the draft use active voice with human subjects where possible?
+9. Does the draft use active voice with concrete subjects (people, organizations, laws, courts, agencies) where possible?
 10. Does the edit keep useful edge and preserve structure unless the structure was hurting the piece?
 11. Are genuinely tangled sentences fixed while clear spoken cadence, fragments, and changes in pace remain intact?
 
+## Policy, legal, and research writing
+
+1. Is every quotation (statute, bill text, opinion, testimony, official's statement) unchanged, word for word?
+2. Are terms of art, defined terms, proper names, bill numbers, and citations kept exactly as written?
+3. Are all numbers, units, years, and dollar bases unchanged, with any doubtful figure flagged rather than fixed?
+4. Are footnotes and citations kept, and are hedges that report real uncertainty in evidence still there?
+
 ## Words to cut
 
-1. Are banned words, filler phrases, often-empty adverbs, and inflated claims removed unless quoted as examples?
+1. Are banned words, filler phrases, often-empty adverbs, and inflated claims removed unless quoted, part of a proper name, or used in their technical sense?
 
 ## Patterns to cut
 
@@ -32,7 +39,7 @@ For detect requests, make sure the response names each pattern found with a quot
 6. Are summary-recap endings cut so the piece ends on a concrete point, takeaway, or next action?
 7. Is formatting slop removed: Emoji headings, decorative bold, bullets that should be prose, headers over tiny sections?
 8. Are colons sentence case unless grammar, a proper noun, a title, or code requires otherwise?
-9. Are em dashes used sparingly: Usually none in short copy, and only 1-2 in longer drafts when they clearly help?
+9. Are em dashes absent from short copy and minimal in long copy, used only where they clearly beat other punctuation?
 
 ## Final read
 

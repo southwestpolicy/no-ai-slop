@@ -28,6 +28,16 @@ You can also install it with `npx`:
 npx skills add petergyang/no-ai-slop --skill no-ai-slop --global --yes
 ```
 
+### SPPI: Claude plugin
+
+This fork is also a Claude plugin marketplace. In Claude Code:
+
+```text
+/plugin install no-ai-slop --marketplace southwestpolicy/no-ai-slop
+```
+
+The SPPI version adds rules for policy, legal, and research writing: it leaves quotations, terms of art, defined terms, citations, and numbers alone.
+
 ## How to use No AI Slop
 
 ### Edit your writing

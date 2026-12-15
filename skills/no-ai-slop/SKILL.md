@@ -29,8 +29,8 @@ If the goal is unclear, ask what the reader should think, feel, or do after read
 - **Front-load only when it improves clarity.** Put conclusions early when that helps the reader. Do not force every section and paragraph into the same point-detail-background shape.
 - **Keep the user's meaning.** Don't invent claims, examples, stats, or opinions. If something is unclear, ask.
 - **Open it up, don't dumb it down.** Keep the substance, nuance, and precision. Strip out only what makes it hard to read: jargon, long sentences, abstract nouns, and tangled structure.
-- **Use active voice.** "The team shipped it Tuesday" beats "the decision emerged." Never let inanimate things do human verbs.
-- **Make every sentence earn its place.** Cut empty qualifiers and throat-clearing. Keep phrases such as "I think," "maybe," or "to be honest" when they express real uncertainty, self-awareness, or the writer's spoken rhythm.
+- **Use active voice.** "The team shipped it Tuesday" beats "the decision emerged." Don't let vague abstractions do human verbs ("the data whispers," "innovation demands"). Laws, bills, rules, courts, and agencies acting in their legal capacity are fine subjects: "The bill caps rates at 36 percent," "The court held," "The rule requires."
+- **Make every sentence earn its place.** Cut empty qualifiers and throat-clearing. Keep phrases such as "I think," "maybe," or "to be honest" when they express real uncertainty, self-awareness, or the writer's spoken rhythm. Keep hedges that report real uncertainty in evidence: "may," "likely," "estimated," "about," and confidence intervals are part of an accurate claim, not filler.
 - **Untangle sentences without flattening the cadence.** Split sentences and paragraphs when they are genuinely hard to follow. Keep longer spoken sentences, fragments, and changes in pace when they are clear and characteristic of the writer.
 - **Be concrete and specific.** Abstraction is where writing goes to die. "The integration improved efficiency" becomes "The integration cut deploy time from 40 minutes to 4." Names, numbers, dates, mechanisms, and examples beat abstractions.
 - **Use the portability test.** If a sentence could move unchanged to another person, company, country, or product, it is probably filler. Cut it or replace it with a fact, example, mechanism, consequence, or judgment specific to this subject.
@@ -41,9 +41,30 @@ If the goal is unclear, ask what the reader should think, feel, or do after read
 - **Preserve useful edge and character.** Keep strong opinions, blunt language, humor, profanity, self-interruptions, and honest admissions when they belong to the writer. Don't replace them with safer or more professional wording.
 - **Keep structure unless it's hurting the piece.** Preserve the writer's progression and detours when they carry personality. If you reorganize, say why in the What changed section.
 
+## Policy, legal, and research writing
+
+These rules override the cuts below when the draft is policy analysis, testimony, comments on a rule, a legal brief, or research.
+
+- **Never edit quoted text.** Statutes, regulations, bill text, court opinions, testimony, and quotes from officials stay word for word, even when they contain banned words or slop patterns. Only edit the writer's own prose around them.
+- **Keep terms of art.** A word with a technical, legal, or statistical meaning is not slop when it carries that meaning. See the context-dependent words below.
+- **Keep proper names exact.** Bill numbers, statute and rule citations, agency names, program names, case names, and titles of laws and reports stay as written, even when a name contains a banned word (the Streamlined Sales and Use Tax Agreement).
+- **Repeat defined terms.** When a law, rule, or paper defines a term, use that term every time. Never swap in a synonym for a defined term, a measure, or a population.
+- **Protect every number.** Don't round, convert, or restate figures, units, years, dollar bases (nominal or inflation-adjusted), or sample sizes. If a number looks wrong, flag it instead of fixing it.
+- **A citation is a named source.** A claim followed by a footnote, endnote, or in-text citation is not weasel attribution. Don't cut the note or the claim.
+- **Allow a short roadmap in long reports.** One paragraph in a white paper's introduction that says what each section covers is a convention readers use, not metadiscourse. Cut roadmaps from short pieces.
+
 ## Words to cut
 
-Banned outright: delve, foster, leverage, utilize, facilitate, empower, streamline, robust, cutting-edge, paradigm shift, game changer, this is huge, this changes everything, tapestry, realm, beacon, multifaceted, meticulous, intricate, paramount, transformative, elevate, embark, supercharge, harness, ever-evolving.
+Banned outright, except in quotations and proper names: delve, cutting-edge, paradigm shift, game changer, this is huge, this changes everything, tapestry, realm, beacon, multifaceted, meticulous, intricate, paramount, transformative, elevate, embark, supercharge, harness, ever-evolving.
+
+Context-dependent words. Cut them as buzzwords and keep them in their technical sense:
+
+- **leverage:** Keep for financial leverage (debt relative to equity or assets) and bargaining leverage. As a verb meaning "use," write "use."
+- **robust:** Keep for statistics (robust standard errors, robustness checks, results robust to a specification). As praise ("a robust framework"), cut it or say what makes the thing strong.
+- **foster:** Keep for foster care, foster youth, and foster families. As a verb meaning "encourage," write what actually happens.
+- **utilize, utilization:** Keep "utilization" as a measured rate (hospital utilization, program utilization). As a verb, write "use."
+- **facilitate, empower:** Keep when describing what a law or rule authorizes ("the statute empowers the commission to set rates"). Otherwise write the direct verb: help, allow, let.
+- **streamline:** Keep in proper names and when the writer specifies what gets removed (fewer forms, shorter review periods). As vague praise, cut it.
 
 Often-empty adverbs: just, literally, honestly, simply, actually, truly, fundamentally, importantly, crucially, inherently, inevitably. Cut them when they add nothing. Keep them when they carry emphasis, uncertainty, contrast, or the writer's natural spoken rhythm.
 
@@ -65,7 +86,7 @@ Often-empty phrases: it's worth noting, it's important to note, at the end of th
 
 **Interpretive metadiscourse.** Cut lines that step outside the subject to tell the reader what to notice, how much weight to give it, or how to interpret the prose: "That last part matters more than it sounds," "The key point is," "As you can see," "This distinction matters," and redundant "In other words." If the point is clear, delete the aside. Otherwise, replace it with support or facts already in the content.
 
-**Weasel attribution.** "Experts agree," "industry reports suggest," "many argue," "widely regarded as," "studies show." Name the source or cut the claim. If the user has no source, ask instead of inventing one.
+**Weasel attribution.** "Experts agree," "industry reports suggest," "many argue," "widely regarded as," "studies show." Name the source or cut the claim. A footnote, endnote, or in-text citation counts as naming the source. If the user has no source, ask instead of inventing one.
 
 **Fake-strong verbs.** Prefer "is" and "has" when they are clearer. "The app serves as a centralized hub for sponsor management" becomes "The app tracks sponsors, drafts, due dates, and approvals in one place."
 
@@ -85,7 +106,7 @@ Often-empty phrases: it's worth noting, it's important to note, at the end of th
 
 **Formatting slop.** Emoji in headings, bold sprinkled mid-sentence for emphasis, bullet lists where two sentences of prose would read better, and headers over two-sentence sections. Format should follow the content, not decorate it.
 
-**Em dashes.** Do not use them as a default rhythm crutch. In short copy, use none. In longer drafts, 1-2 are fine if they clearly beat commas, periods, or parentheses. Remove clusters and decorative dashes.
+**Em dashes.** Do not use them as a default rhythm crutch. In short copy (social posts, emails, press releases, op-eds, one-pagers), use none. In long copy (white papers, briefs, testimony), they are allowed but keep them minimal: use one only where it clearly beats a comma, period, or parentheses. Remove clusters and decorative dashes. Never change an em dash inside quoted text.
 
 ## Workflow
 
